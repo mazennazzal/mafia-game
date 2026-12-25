@@ -1,2 +1,3 @@
-# mafia-game
-Mafia party game
+# مافيا
+
+لعبة المافيا، صفحة ويب ثابتة. `index.html` هي اللعبة، و`room.js` بيوصل التلفونات ببعض عن طريق PeerJS.
